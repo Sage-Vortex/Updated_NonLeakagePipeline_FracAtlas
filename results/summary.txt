@@ -1,0 +1,258 @@
+
+======== LABEL DERIVATION AUDIT ========
+train: found=1347 kept=1344 missing_label=0 empty_label=3 mixed(Healthy+fracture boxes)=0 unmapped=0
+   empty-label image (inspect it!): Human Bone Fractures Multi-modal Image Dataset (HBFMID)\Bone Fractures Detection\train\images\114_jpg.rf.8fb68ebceb36b9a54b444df085eee45b.jpg
+   empty-label image (inspect it!): Human Bone Fractures Multi-modal Image Dataset (HBFMID)\Bone Fractures Detection\train\images\114_jpg.rf.9cc2885ecffd2ec5163828c485f30956.jpg
+   empty-label image (inspect it!): Human Bone Fractures Multi-modal Image Dataset (HBFMID)\Bone Fractures Detection\train\images\114_jpg.rf.d9ca08ff087f9fd2f14d8c1403e16f19.jpg
+valid: found=128 kept=128 missing_label=0 empty_label=0 mixed(Healthy+fracture boxes)=0 unmapped=0
+TOTAL images=1472  fracture=1411  Healthy=61  Healthy prevalence=4.14%  majority-class baseline accuracy=95.86%
+  train: n=1344 fracture=1290 Healthy=54
+  valid: n=128 fracture=121 Healthy=7
+Images per raw class (an image with several box types counts in each):
+   0 Comminuted             171
+   1 Greenstick             91
+   2 Healthy                61
+   3 Linear                 22
+   4 Oblique Displaced      366
+   5 Oblique                55
+   6 Segmental              21
+   7 Spiral                 71
+   8 Transverse Displaced   617
+   9 Transverse             116
+
+======== SOURCE-IMAGE GROUPING / DUPLICATE AUDIT ========
+  n_images: 1472
+  n_stems_ignoring_label: 233
+  n_filename_sources: 241
+  n_groups: 238
+  phash_merges: 3
+  max_group_size: 21
+  mean_group_size: 6.184873949579832
+  mixed_class_groups: 0
+  groups_class0: 10
+  groups_class1: 228
+  images_per_group_class0: 6.1
+  (If n_filename_sources << n_images the train folder contains augmented copies of the same
+   radiograph; image-level splitting would put siblings in both train and test.)
+  image pairs with perceptual-hash distance <= 0: 121
+  image pairs with perceptual-hash distance <= 3: 518
+  image pairs with perceptual-hash distance <= 5: 1109
+  image pairs with perceptual-hash distance <= 8: 2294
+  valid-folder images with a near-duplicate (<=3) in the train folder: 31 of 128
+
+======== SHORTCUT AUDIT (can the label be predicted without the fracture?) ========
+feature     mean (Healthy)   mean (fracture)
+width               640.00            640.00
+height              640.00            640.00
+aspect                1.00              1.00
+filesize          29926.98          26517.10
+mean                 73.74             64.61
+std                  64.92             59.09
+p5                    9.90              6.81
+p95                 194.69            177.88
+Grouped-CV AUC from image size / file size / brightness only : 0.528
+Grouped-CV AUC from an 8x8 thumbnail only (64 numbers)       : 0.769
+Interpretation: ~0.5 = no shortcut.  > ~0.85 = the label is largely recoverable from
+acquisition/appearance cues; a near-perfect DenseNet score would then NOT prove fracture detection.
+Saved results/audit_contact_sheet.png  -> LOOK at it: do Healthy and fracture images
+look like the same kind of radiograph (same body parts, same view, same source)?
+
+======== BACKBONE BASELINES  N=1472 ========
+[backbones repeat 1/3 fold 1/5]
+[backbones repeat 1/3 fold 2/5]
+[backbones repeat 1/3 fold 3/5]
+[backbones repeat 1/3 fold 4/5]
+[backbones repeat 1/3 fold 5/5]
+[backbones repeat 2/3 fold 1/5]
+[backbones repeat 2/3 fold 2/5]
+[backbones repeat 2/3 fold 3/5]
+[backbones repeat 2/3 fold 4/5]
+[backbones repeat 2/3 fold 5/5]
+[backbones repeat 3/3 fold 1/5]
+[backbones repeat 3/3 fold 2/5]
+[backbones repeat 3/3 fold 3/5]
+[backbones repeat 3/3 fold 4/5]
+[backbones repeat 3/3 fold 5/5]
+
+======== BACKBONE -> calibrated SVM (pooled OOF, clean; mean over repeats, 95% cluster-bootstrap CI) ========
+majority-class baseline accuracy = 95.86%
+backbone                             dim     acc  balAcc          [95% CI]   sens   spec    MCC    AUC
+DenseNet121 (proposed backbone)     1024  0.9586  0.5000  [0.500,0.500]  1.000  0.000  0.000  0.757
+ResNet50                            2048  0.9581  0.4998  [0.499,0.500]  1.000  0.000 -0.004  0.715
+EfficientNetB0                      1280  0.9586  0.5000  [0.500,0.500]  1.000  0.000  0.000  0.708
+EfficientNetV2S                     1280  0.9586  0.5000  [0.500,0.500]  1.000  0.000  0.000  0.760
+ConvNeXtTiny                         768  0.9583  0.4999  [0.500,0.500]  1.000  0.000 -0.002  0.578
+  ResNet50 minus DenseNet121: balAcc diff = -0.0002 [-0.0006, +0.0000]
+  EfficientNetB0 minus DenseNet121: balAcc diff = +0.0000 [+0.0000, +0.0000]
+  EfficientNetV2S minus DenseNet121: balAcc diff = +0.0000 [+0.0000, +0.0000]
+  ConvNeXtTiny minus DenseNet121: balAcc diff = -0.0001 [-0.0004, +0.0000]
+
+======== ROBUSTNESS AT THREE SEVERITY LEVELS  N=1472 groups=238 repeats=3 ========
+Levels (mild / main* / severe): Noise sigma 10/25*/50 | Blur kernel 3/5*/9 | LowContrast alpha 0.8/0.6*/0.4 | LowResolution scale 0.75/0.5*/0.25
+  extracting dn features for Noise sigma=10 (1472 images, cached afterwards) ...
+  extracting sg features for Noise sigma=10 (1472 images, cached afterwards) ...
+  extracting dn features for Noise sigma=50 (1472 images, cached afterwards) ...
+  extracting sg features for Noise sigma=50 (1472 images, cached afterwards) ...
+  extracting dn features for Blur kernel=3 (1472 images, cached afterwards) ...
+  extracting sg features for Blur kernel=3 (1472 images, cached afterwards) ...
+  extracting dn features for Blur kernel=9 (1472 images, cached afterwards) ...
+  extracting sg features for Blur kernel=9 (1472 images, cached afterwards) ...
+  extracting dn features for LowContrast alpha=0.8 (1472 images, cached afterwards) ...
+  extracting sg features for LowContrast alpha=0.8 (1472 images, cached afterwards) ...
+  extracting dn features for LowContrast alpha=0.4 (1472 images, cached afterwards) ...
+  extracting sg features for LowContrast alpha=0.4 (1472 images, cached afterwards) ...
+  extracting dn features for LowResolution scale=0.75 (1472 images, cached afterwards) ...
+  extracting sg features for LowResolution scale=0.75 (1472 images, cached afterwards) ...
+  extracting dn features for LowResolution scale=0.25 (1472 images, cached afterwards) ...
+  extracting sg features for LowResolution scale=0.25 (1472 images, cached afterwards) ...
+features ready for all settings
+
+======== SIFT KEYPOINTS PER SETTING (images with zero keypoints are given a zero descriptor) ========
+setting                              images with 0 keypoints    median keypoints   min
+Original                                             0 / 1472            91         6
+Noise sigma=10                                       0 / 1472           118         9
+Noise sigma=25 (main)                                0 / 1472           173        19
+Noise sigma=50                                       0 / 1472           205        23
+Blur kernel=3                                        0 / 1472            87         5
+Blur kernel=5 (main)                                 0 / 1472            84         6
+Blur kernel=9                                        0 / 1472            71         5
+LowContrast alpha=0.8                                0 / 1472            63         2
+LowContrast alpha=0.6 (main)                         1 / 1472            34         0
+LowContrast alpha=0.4                               30 / 1472            15         0
+LowResolution scale=0.75                             0 / 1472            88         6
+LowResolution scale=0.5 (main)                       0 / 1472            84         5
+LowResolution scale=0.25                             0 / 1472            80         3
+
+======== IMAGE QUALITY OF EACH SETTING vs THE CLEAN IMAGE (quantitative severity) ========
+PSNR in dB (higher = closer to clean; ~40 dB barely visible, ~20 dB strong); SSIM from 1 (identical) to 0.
+setting                             PSNR (dB)    SSIM
+Noise sigma=10                          28.93   0.474
+Noise sigma=25 (main)                   21.27   0.165
+Noise sigma=50                          15.68   0.062
+Blur kernel=3                           43.75   0.993
+Blur kernel=5 (main)                    40.57   0.985
+Blur kernel=9                           36.30   0.963
+LowContrast alpha=0.8                   23.33   0.974
+LowContrast alpha=0.6 (main)            17.31   0.882
+LowContrast alpha=0.4                   13.79   0.706
+LowResolution scale=0.75                44.61   0.994
+LowResolution scale=0.5 (main)          40.54   0.985
+LowResolution scale=0.25                34.76   0.953
+(mean over 150 evenly spaced images)
+
+======== CROSS-VALIDATION (identical folds and seeds to main_pipeline.py) ========
+[repeat 1/3 fold 1/5] done
+[repeat 1/3 fold 2/5] done
+[repeat 1/3 fold 3/5] done
+[repeat 1/3 fold 4/5] done
+[repeat 1/3 fold 5/5] done
+[repeat 2/3 fold 1/5] done
+[repeat 2/3 fold 2/5] done
+[repeat 2/3 fold 3/5] done
+[repeat 2/3 fold 4/5] done
+[repeat 2/3 fold 5/5] done
+[repeat 3/3 fold 1/5] done
+[repeat 3/3 fold 2/5] done
+[repeat 3/3 fold 3/5] done
+[repeat 3/3 fold 4/5] done
+[repeat 3/3 fold 5/5] done
+
+======== TABLE 1 - THRESHOLD-FREE: AUC (mean over folds that contain both classes) ========
+setting                              DenseNet->SVM   SIFT+GLCM->FNN   Stacked LR
+Original                                     0.823            0.758        0.756
+Noise sigma=10                               0.736            0.664        0.661
+Noise sigma=25 (main)                        0.638            0.617        0.606
+Noise sigma=50                               0.588            0.547        0.538
+Blur kernel=3                                0.823            0.774        0.761
+Blur kernel=5 (main)                         0.817            0.779        0.756
+Blur kernel=9                                0.790            0.807        0.762
+LowContrast alpha=0.8                        0.828            0.757        0.724
+LowContrast alpha=0.6 (main)                 0.830            0.752        0.663
+LowContrast alpha=0.4                        0.827            0.693        0.681
+LowResolution scale=0.75                     0.826            0.766        0.750
+LowResolution scale=0.5 (main)               0.819            0.787        0.759
+LowResolution scale=0.25                     0.785            0.769        0.724
+(per-fold AUCs averaged over 13 folds that contain both classes; chance = 0.5)
+
+======== TABLE 2 - AT THE THRESHOLD CHOSEN ON TRAINING FOLDS (Youden, fixed on clean data, NOT re-tuned per degradation) ========
+recall = sensitivity (fracture). F1(F) = F1 for fracture, F1(H) = F1 for Healthy. Counts = TP FN FP TN (repeat 1).
+setting                           model                  recall   spec  balAcc  F1(F)  F1(H)    MCC   TP FN FP TN
+Original                          DenseNet->SVM(ens)      0.675  0.749   0.712  0.799  0.163  0.179   1047 364 18 43
+Original                          SIFT+GLCM->FNN(ens)     0.574  0.645   0.610  0.721  0.115  0.089   764 647 17 44
+Original                          Stacked LR              0.490  0.710   0.600  0.650  0.106  0.080   613 798 17 44
+Noise sigma=10                    DenseNet->SVM(ens)      0.864  0.322   0.593  0.912  0.128  0.098   1346 65 55 6
+Noise sigma=10                    SIFT+GLCM->FNN(ens)     0.461  0.596   0.528  0.622  0.086  0.023   593 818 17 44
+Noise sigma=10                    Stacked LR              0.413  0.727   0.570  0.579  0.095  0.057   535 876 17 44
+Noise sigma=25 (main)             DenseNet->SVM(ens)      0.850  0.257   0.553  0.900  0.113  0.077   1390 21 55 6
+Noise sigma=25 (main)             SIFT+GLCM->FNN(ens)     0.402  0.590   0.496  0.563  0.078 -0.004   510 901 18 43
+Noise sigma=25 (main)             Stacked LR              0.378  0.792   0.585  0.545  0.098  0.070   532 879 17 44
+Noise sigma=50                    DenseNet->SVM(ens)      0.810  0.273   0.542  0.873  0.070  0.072   1411 0 60 1
+Noise sigma=50                    SIFT+GLCM->FNN(ens)     0.351  0.656   0.504  0.509  0.080  0.001   399 1012 16 45
+Noise sigma=50                    Stacked LR              0.364  0.699   0.532  0.528  0.085  0.026   477 934 20 41
+Blur kernel=3                     DenseNet->SVM(ens)      0.688  0.743   0.716  0.808  0.167  0.185   1066 345 18 43
+Blur kernel=3                     SIFT+GLCM->FNN(ens)     0.594  0.634   0.614  0.737  0.118  0.094   810 601 18 43
+Blur kernel=3                     Stacked LR              0.508  0.683   0.595  0.666  0.105  0.077   643 768 18 43
+Blur kernel=5 (main)              DenseNet->SVM(ens)      0.703  0.705   0.704  0.818  0.166  0.177   1093 318 20 41
+Blur kernel=5 (main)              SIFT+GLCM->FNN(ens)     0.604  0.628   0.616  0.744  0.120  0.096   819 592 19 42
+Blur kernel=5 (main)              Stacked LR              0.512  0.667   0.589  0.669  0.104  0.072   635 776 20 41
+Blur kernel=9                     DenseNet->SVM(ens)      0.733  0.634   0.683  0.836  0.165  0.165   1146 265 24 37
+Blur kernel=9                     SIFT+GLCM->FNN(ens)     0.637  0.650   0.643  0.769  0.133  0.120   865 546 19 42
+Blur kernel=9                     Stacked LR              0.530  0.645   0.588  0.684  0.104  0.071   655 756 20 41
+LowContrast alpha=0.8             DenseNet->SVM(ens)      0.695  0.749   0.722  0.813  0.172  0.191   1068 343 18 43
+LowContrast alpha=0.8             SIFT+GLCM->FNN(ens)     0.635  0.601   0.618  0.768  0.121  0.099   868 543 17 44
+LowContrast alpha=0.8             Stacked LR              0.526  0.716   0.621  0.682  0.114  0.097   666 745 17 44
+LowContrast alpha=0.6 (main)      DenseNet->SVM(ens)      0.729  0.716   0.722  0.836  0.181  0.198   1113 298 21 40
+LowContrast alpha=0.6 (main)      SIFT+GLCM->FNN(ens)     0.718  0.459   0.589  0.824  0.118  0.080   1007 404 27 34
+LowContrast alpha=0.6 (main)      Stacked LR              0.560  0.694   0.627  0.711  0.120  0.103   730 681 24 37
+LowContrast alpha=0.4             DenseNet->SVM(ens)      0.778  0.579   0.679  0.865  0.170  0.167   1186 225 35 26
+LowContrast alpha=0.4             SIFT+GLCM->FNN(ens)     0.801  0.432   0.616  0.877  0.143  0.115   1135 276 31 30
+LowContrast alpha=0.4             Stacked LR              0.584  0.650   0.617  0.729  0.118  0.096   773 638 25 36
+LowResolution scale=0.75          DenseNet->SVM(ens)      0.688  0.743   0.716  0.808  0.168  0.185   1069 342 18 43
+LowResolution scale=0.75          SIFT+GLCM->FNN(ens)     0.589  0.634   0.611  0.732  0.117  0.092   795 616 19 42
+LowResolution scale=0.75          Stacked LR              0.506  0.689   0.598  0.664  0.106  0.078   635 776 18 43
+LowResolution scale=0.5 (main)    DenseNet->SVM(ens)      0.703  0.716   0.709  0.818  0.168  0.182   1089 322 19 42
+LowResolution scale=0.5 (main)    SIFT+GLCM->FNN(ens)     0.605  0.639   0.622  0.746  0.122  0.101   827 584 18 43
+LowResolution scale=0.5 (main)    Stacked LR              0.516  0.672   0.594  0.672  0.105  0.076   644 767 19 42
+LowResolution scale=0.25          DenseNet->SVM(ens)      0.722  0.656   0.689  0.830  0.165  0.168   1126 285 22 39
+LowResolution scale=0.25          SIFT+GLCM->FNN(ens)     0.605  0.607   0.606  0.744  0.115  0.087   814 597 19 42
+LowResolution scale=0.25          Stacked LR              0.509  0.634   0.572  0.666  0.098  0.057   638 773 21 40
+
+======== TABLE 3 - AT THE DEFAULT THRESHOLD 0.5: fraction of images predicted 'fracture' (1.000 = collapsed to all-fracture) ========
+setting                                  DenseNet->SVM      SIFT+GLCM->FNN          Stacked LR          Stacked RF
+Original                                         0.998               0.913               1.000               0.989
+Noise sigma=10                                   1.000               0.855               1.000               0.996
+Noise sigma=25 (main)                            1.000               0.827               1.000               0.999
+Noise sigma=50                                   1.000               0.814               1.000               0.998
+Blur kernel=3                                    0.999               0.923               1.000               0.988
+Blur kernel=5 (main)                             0.999               0.925               1.000               0.986
+Blur kernel=9                                    1.000               0.938               1.000               0.990
+LowContrast alpha=0.8                            0.999               0.934               1.000               0.988
+LowContrast alpha=0.6 (main)                     1.000               0.962               1.000               0.986
+LowContrast alpha=0.4                            1.000               0.961               1.000               0.993
+LowResolution scale=0.75                         0.998               0.920               1.000               0.987
+LowResolution scale=0.5 (main)                   0.999               0.928               1.000               0.989
+LowResolution scale=0.25                         1.000               0.921               1.000               0.992
+
+======== CONFUSION MATRICES, CLEAN IMAGES (repeat 1; rows = true, columns = predicted) ========
+majority-class baseline: all 1411 fracture images correct, all 61 Healthy images wrong
+DenseNet->SVM          @0.5     Fracture: TP=1410  FN=1     | Healthy: FP=61   TN=0      (sens 0.998, spec 0.000)
+SIFT+GLCM->FNN         @0.5     Fracture: TP=1297  FN=114   | Healthy: FP=46   TN=15     (sens 0.920, spec 0.235)
+Stacked LR             @0.5     Fracture: TP=1411  FN=0     | Healthy: FP=61   TN=0      (sens 1.000, spec 0.000)
+Stacked RF             @0.5     Fracture: TP=1385  FN=26    | Healthy: FP=60   TN=1      (sens 0.989, spec 0.005)
+DenseNet->SVM(ens)     @Youden  Fracture: TP=1047  FN=364   | Healthy: FP=18   TN=43     (sens 0.675, spec 0.749)
+SIFT+GLCM->FNN(ens)    @Youden  Fracture: TP=764   FN=647   | Healthy: FP=17   TN=44     (sens 0.574, spec 0.645)
+Stacked LR             @Youden  Fracture: TP=613   FN=798   | Healthy: FP=17   TN=44     (sens 0.490, spec 0.710)
+
+======== DONE - paste results/summary.txt (the sections above) back ========
+
+======== FIGURE 4.2 NUMBERS (must equal Table 4) ========
+Image-level split    acc=0.992 sens=0.997 spec=0.869 balAcc=0.933 AUC=0.999
+Source-level split   acc=0.954 sens=0.994 spec=0.033 balAcc=0.513 AUC=0.751
+saved results/fig_leakage.png
+
+======== EXTERNAL VALIDATION ========
+training on 1472 HBFMID images (fracture=1411, Healthy=61)
+external images: fractured=719 non-fractured=3366  prevalence=17.6% fractured  majority-class baseline accuracy=82.4%
+external images with a near-duplicate (pHash<=3) in HBFMID: 0 of 4085  (should be ~0)
+internal Youden threshold for stacked LR (fixed, not re-tuned externally) = 0.965
+  extracting dn_Original for 4085 images (cached afterwards) ...

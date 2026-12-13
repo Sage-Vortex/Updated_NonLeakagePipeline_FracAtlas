@@ -1,0 +1,14 @@
+setting,images_zero_keypoints,n_images,median_keypoints,min_keypoints
+Original,0,1472,91.0,6
+Noise sigma=10,0,1472,118.0,9
+Noise sigma=25 (main),0,1472,173.0,19
+Noise sigma=50,0,1472,205.0,23
+Blur kernel=3,0,1472,87.0,5
+Blur kernel=5 (main),0,1472,84.0,6
+Blur kernel=9,0,1472,71.0,5
+LowContrast alpha=0.8,0,1472,63.0,2
+LowContrast alpha=0.6 (main),1,1472,34.5,0
+LowContrast alpha=0.4,30,1472,15.0,0
+LowResolution scale=0.75,0,1472,88.5,6
+LowResolution scale=0.5 (main),0,1472,84.0,5
+LowResolution scale=0.25,0,1472,80.0,3

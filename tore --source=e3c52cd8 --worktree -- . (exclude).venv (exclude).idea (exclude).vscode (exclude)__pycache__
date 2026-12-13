@@ -1,0 +1,103 @@
+[33me3c52cd8[m Initial upload of BoneFracture project
+ .../INSTALLER                                      |     0
+ .../cloudpickle-3.1.2.dist-info/METADATA           |   187 [32m+[m
+ .../cloudpickle-3.1.2.dist-info/RECORD             |    11 [32m+[m
+ .../cloudpickle-3.1.2.dist-info/WHEEL              |     4 [32m+[m
+ .../cloudpickle-3.1.2.dist-info/licenses/LICENSE   |    32 [32m+[m
+ .venv/Lib/site-packages/cloudpickle/__init__.py    |    18 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m453[m bytes
+ .../__pycache__/cloudpickle.cpython-312.pyc        |   Bin [31m0[m -> [32m55524[m bytes
+ .../__pycache__/cloudpickle_fast.cpython-312.pyc   |   Bin [31m0[m -> [32m645[m bytes
+ .venv/Lib/site-packages/cloudpickle/cloudpickle.py |  1552 [32m++[m
+ .../site-packages/cloudpickle/cloudpickle_fast.py  |    14 [32m+[m
+ .../INSTALLER}                                     |     0
+ .../colorama-0.4.6.dist-info/METADATA              |   441 [32m+[m
+ .../site-packages/colorama-0.4.6.dist-info/RECORD  |    31 [32m+[m
+ .../site-packages/colorama-0.4.6.dist-info/WHEEL   |     5 [32m+[m
+ .../colorama-0.4.6.dist-info/licenses/LICENSE.txt  |    27 [32m+[m
+ .venv/Lib/site-packages/colorama/__init__.py       |     7 [32m+[m
+ .../colorama/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m486[m bytes
+ .../colorama/__pycache__/ansi.cpython-312.pyc      |   Bin [31m0[m -> [32m3939[m bytes
+ .../__pycache__/ansitowin32.cpython-312.pyc        |   Bin [31m0[m -> [32m16400[m bytes
+ .../__pycache__/initialise.cpython-312.pyc         |   Bin [31m0[m -> [32m3544[m bytes
+ .../colorama/__pycache__/win32.cpython-312.pyc     |   Bin [31m0[m -> [32m8126[m bytes
+ .../colorama/__pycache__/winterm.cpython-312.pyc   |   Bin [31m0[m -> [32m9082[m bytes
+ .venv/Lib/site-packages/colorama/ansi.py           |   102 [32m+[m
+ .venv/Lib/site-packages/colorama/ansitowin32.py    |   277 [32m+[m
+ .venv/Lib/site-packages/colorama/initialise.py     |   121 [32m+[m
+ .venv/Lib/site-packages/colorama/tests/__init__.py |     1 [32m+[m
+ .../tests/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m192[m bytes
+ .../tests/__pycache__/ansi_test.cpython-312.pyc    |   Bin [31m0[m -> [32m5461[m bytes
+ .../__pycache__/ansitowin32_test.cpython-312.pyc   |   Bin [31m0[m -> [32m18083[m bytes
+ .../__pycache__/initialise_test.cpython-312.pyc    |   Bin [31m0[m -> [32m11747[m bytes
+ .../tests/__pycache__/isatty_test.cpython-312.pyc  |   Bin [31m0[m -> [32m4898[m bytes
+ .../tests/__pycache__/utils.cpython-312.pyc        |   Bin [31m0[m -> [32m2482[m bytes
+ .../tests/__pycache__/winterm_test.cpython-312.pyc |   Bin [31m0[m -> [32m6606[m bytes
+ .../Lib/site-packages/colorama/tests/ansi_test.py  |    76 [32m+[m
+ .../colorama/tests/ansitowin32_test.py             |   294 [32m+[m
+ .../colorama/tests/initialise_test.py              |   189 [32m+[m
+ .../site-packages/colorama/tests/isatty_test.py    |    57 [32m+[m
+ .venv/Lib/site-packages/colorama/tests/utils.py    |    49 [32m+[m
+ .../site-packages/colorama/tests/winterm_test.py   |   131 [32m+[m
+ .venv/Lib/site-packages/colorama/win32.py          |   180 [32m+[m
+ .venv/Lib/site-packages/colorama/winterm.py        |   195 [32m+[m
+ .../llvmlite-0.50.0.dist-info/DELVEWHEEL           |     2 [32m+[m
+ .../llvmlite-0.50.0.dist-info/INSTALLER            |     1 [32m+[m
+ .../llvmlite-0.50.0.dist-info/METADATA             |   147 [32m+[m
+ .../site-packages/llvmlite-0.50.0.dist-info/RECORD |    86 [32m+[m
+ .../site-packages/llvmlite-0.50.0.dist-info/WHEEL  |     5 [32m+[m
+ .../llvmlite-0.50.0.dist-info/licenses/LICENSE     |    24 [32m+[m
+ .../licenses/LICENSE.thirdparty                    |   225 [32m+[m
+ .../llvmlite-0.50.0.dist-info/top_level.txt        |     1 [32m+[m
+ .../msvcp140-8f141b4454fa78db34bc1f28c571b4da.dll  |   Bin [31m0[m -> [32m557648[m bytes
+ .venv/Lib/site-packages/llvmlite/__init__.py       |    22 [32m+[m
+ .../llvmlite/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m1299[m bytes
+ .../llvmlite/__pycache__/_version.cpython-312.pyc  |   Bin [31m0[m -> [32m476[m bytes
+ .../llvmlite/__pycache__/utils.cpython-312.pyc     |   Bin [31m0[m -> [32m1041[m bytes
+ .venv/Lib/site-packages/llvmlite/_version.py       |    11 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/__init__.py |    18 [32m+[m
+ .../binding/__pycache__/__init__.cpython-312.pyc   |   Bin [31m0[m -> [32m605[m bytes
+ .../binding/__pycache__/analysis.cpython-312.pyc   |   Bin [31m0[m -> [32m3002[m bytes
+ .../binding/__pycache__/common.cpython-312.pyc     |   Bin [31m0[m -> [32m1327[m bytes
+ .../binding/__pycache__/config.cpython-312.pyc     |   Bin [31m0[m -> [32m5572[m bytes
+ .../binding/__pycache__/context.cpython-312.pyc    |   Bin [31m0[m -> [32m2069[m bytes
+ .../binding/__pycache__/dylib.cpython-312.pyc      |   Bin [31m0[m -> [32m2194[m bytes
+ .../__pycache__/executionengine.cpython-312.pyc    |   Bin [31m0[m -> [32m15530[m bytes
+ .../binding/__pycache__/ffi.cpython-312.pyc        |   Bin [31m0[m -> [32m19593[m bytes
+ .../binding/__pycache__/initfini.cpython-312.pyc   |   Bin [31m0[m -> [32m3639[m bytes
+ .../binding/__pycache__/linker.cpython-312.pyc     |   Bin [31m0[m -> [32m1119[m bytes
+ .../binding/__pycache__/module.cpython-312.pyc     |   Bin [31m0[m -> [32m19111[m bytes
+ .../__pycache__/newpassmanagers.cpython-312.pyc    |   Bin [31m0[m -> [32m54725[m bytes
+ .../__pycache__/object_file.cpython-312.pyc        |   Bin [31m0[m -> [32m6147[m bytes
+ .../binding/__pycache__/options.cpython-312.pyc    |   Bin [31m0[m -> [32m909[m bytes
+ .../binding/__pycache__/orcjit.cpython-312.pyc     |   Bin [31m0[m -> [32m17108[m bytes
+ .../binding/__pycache__/targets.cpython-312.pyc    |   Bin [31m0[m -> [32m22173[m bytes
+ .../binding/__pycache__/typeref.cpython-312.pyc    |   Bin [31m0[m -> [32m14266[m bytes
+ .../binding/__pycache__/value.cpython-312.pyc      |   Bin [31m0[m -> [32m33304[m bytes
+ .../Lib/site-packages/llvmlite/binding/analysis.py |    69 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/common.py |    34 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/config.py |   143 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/context.py  |    31 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/dylib.py  |    45 [32m+[m
+ .../llvmlite/binding/executionengine.py            |   330 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/ffi.py    |   410 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/initfini.py |    85 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/linker.py |    20 [32m+[m
+ .../site-packages/llvmlite/binding/llvmlite.dll    |   Bin [31m0[m -> [32m120369664[m bytes
+ .venv/Lib/site-packages/llvmlite/binding/module.py |   349 [32m+[m
+ .../llvmlite/binding/newpassmanagers.py            |  1022 [32m+[m
+ .../site-packages/llvmlite/binding/object_file.py  |    82 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/options.py  |    17 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/orcjit.py |   342 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/targets.py  |   462 [32m+[m
+ .../Lib/site-packages/llvmlite/binding/typeref.py  |   267 [32m+[m
+ .venv/Lib/site-packages/llvmlite/binding/value.py  |   632 [32m+[m
+ .venv/Lib/site-packages/llvmlite/ir/__init__.py    |    11 [32m+[m
+ .../ir/__pycache__/__init__.cpython-312.pyc        |   Bin [31m0[m -> [32m485[m bytes
+ .../llvmlite/ir/__pycache__/_utils.cpython-312.pyc |   Bin [31m0[m -> [32m4364[m bytes
+ .../ir/__pycache__/builder.cpython-312.pyc         |   Bin [31m0[m -> [32m50715[m bytes
+ .../ir/__pycache__/context.cpython-312.pyc         |   Bin [31m0[m -> [32m1227[m bytes
+ .../ir/__pycache__/instructions.cpython-312.pyc    |   Bin [31m0[m -> [32m54335[m bytes
+ .../llvmlite/ir/__pycache__/module.cpython-312.pyc |   Bin [31m0[m -> [32m13538[m bytes
+ .../ir/__pycache__/transforms.cpython-312.pyc      |   Bin [31m0[m -> [32m3732[m bytes
+ .../llvmlite/ir/__pycache__/types.cpython-312.pyc  |   Bin

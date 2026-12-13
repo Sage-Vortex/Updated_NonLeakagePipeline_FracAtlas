@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+.idea/
+.vscode/
+FracAtlas/
+Human Bone Fractures Multi-modal Image Dataset (HBFMID)/
