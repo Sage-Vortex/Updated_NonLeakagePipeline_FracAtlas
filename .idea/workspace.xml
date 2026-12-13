@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="97d6978e-d62c-404f-8639-41a0455967c0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/main_pipeline.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_pipeline.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/101_jpg.rf.32c5675b216fa6fb708a92214b889f8b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/101_jpg.rf.32c5675b216fa6fb708a92214b889f8b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/102_jpg.rf.2a24ccdf9a3242177f430875fe80a0c0.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/102_jpg.rf.2a24ccdf9a3242177f430875fe80a0c0.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/102_jpg.rf.7020bd3bd0fa0e01ff7a5875c460d01c.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/102_jpg.rf.7020bd3bd0fa0e01ff7a5875c460d01c.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/10_jpg.rf.7e615048345bfa9528dc9f53e3bfe9a9.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/10_jpg.rf.7e615048345bfa9528dc9f53e3bfe9a9.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/10_jpg.rf.c3cc988fca308b1761270d499f533b30.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/10_jpg.rf.c3cc988fca308b1761270d499f533b30.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/112_jpg.rf.51ac5a8fd0e77347833b463eccc8a12c.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/112_jpg.rf.51ac5a8fd0e77347833b463eccc8a12c.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/119_jpg.rf.3672e757f4d17b3ca305a44c7399edc0.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/119_jpg.rf.3672e757f4d17b3ca305a44c7399edc0.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.27be6e64c460d6f1f76cd611cb809218.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.27be6e64c460d6f1f76cd611cb809218.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.8a1b9bd391917ee1c46c90b11dc6c850.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.8a1b9bd391917ee1c46c90b11dc6c850.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.e2c059e824e9d98319558f1c214a5c3f.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/120_jpg.rf.e2c059e824e9d98319558f1c214a5c3f.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/121_jpg.rf.b0ec23f8008d11db4475f12a513242af.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/121_jpg.rf.b0ec23f8008d11db4475f12a513242af.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/122_jpg.rf.20b1dba26e24daa154c1c4b8c7add88b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/122_jpg.rf.20b1dba26e24daa154c1c4b8c7add88b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/122_jpg.rf.919211c0579ce76d92faf990aa2ae983.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/122_jpg.rf.919211c0579ce76d92faf990aa2ae983.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.4d8bdbc44154abbeb30aec646e213d58.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.4d8bdbc44154abbeb30aec646e213d58.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.b829cdab4f287a7598d3c6dbac4669ff.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.b829cdab4f287a7598d3c6dbac4669ff.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.f5dec7e9b333e9bb48ed59dd3de9c339.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/125_jpg.rf.f5dec7e9b333e9bb48ed59dd3de9c339.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/128_jpg.rf.478baeefe20955539b568a0b97903a54.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/128_jpg.rf.478baeefe20955539b568a0b97903a54.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/128_jpg.rf.fe5a911ec4c7037174cd11348f8a4e00.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/128_jpg.rf.fe5a911ec4c7037174cd11348f8a4e00.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/132_jpg.rf.ff2c1e4c794acd6e83ebd417bb42754d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/132_jpg.rf.ff2c1e4c794acd6e83ebd417bb42754d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/136_jpg.rf.2713d6859d29751fb2ee32eba48165f5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/136_jpg.rf.2713d6859d29751fb2ee32eba48165f5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/136_jpg.rf.3d73c409a70d9a77abbe59155dd88185.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/136_jpg.rf.3d73c409a70d9a77abbe59155dd88185.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/139_jpg.rf.55b7d84f530ff1c6b9c6aae029731d92.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/139_jpg.rf.55b7d84f530ff1c6b9c6aae029731d92.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/139_jpg.rf.c134d1e07f8a33119e7e3a060e60de95.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/139_jpg.rf.c134d1e07f8a33119e7e3a060e60de95.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/140_jpg.rf.1f580ffeadd1e663d15b621cb32f2c1d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/140_jpg.rf.1f580ffeadd1e663d15b621cb32f2c1d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/140_jpg.rf.3e926c26c5a51d61528ef56b226f0ef5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/140_jpg.rf.3e926c26c5a51d61528ef56b226f0ef5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/146_jpg.rf.b97cec9df4164e597a9c46fc715ed2be.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/146_jpg.rf.b97cec9df4164e597a9c46fc715ed2be.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.ac72cb92b1360da77392254db836510a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.ac72cb92b1360da77392254db836510a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.b81b7aaf0a1ba3e43cb5ecd2b1c50661.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.b81b7aaf0a1ba3e43cb5ecd2b1c50661.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.b87ff5b0bcf1f0d149e129113232f781.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/149_jpg.rf.b87ff5b0bcf1f0d149e129113232f781.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.5c224f71e62a1db78ebec830d9e7cf65.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.5c224f71e62a1db78ebec830d9e7cf65.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.91253b9d931b8762dab5296394d4bfd7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.91253b9d931b8762dab5296394d4bfd7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.fb35665eeb7815eb2527286d6c71abc7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/153_jpg.rf.fb35665eeb7815eb2527286d6c71abc7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/157_jpg.rf.08b7e0e6a2b367e65d4050b29244617d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/157_jpg.rf.08b7e0e6a2b367e65d4050b29244617d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/157_jpg.rf.8198ac62e509b4ae389e02486c51b33b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/157_jpg.rf.8198ac62e509b4ae389e02486c51b33b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/15_jpg.rf.bc9a8b8b457bc47be9a4efd73696e660.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/15_jpg.rf.bc9a8b8b457bc47be9a4efd73696e660.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.65a4acb0c0589aa5eaa33e7a9207afad.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.65a4acb0c0589aa5eaa33e7a9207afad.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.fe37cf4031547ebe1606404b1b3360c3.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.fe37cf4031547ebe1606404b1b3360c3.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.fe76f44b3c009ee231b106e76ae0205d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/167_jpg.rf.fe76f44b3c009ee231b106e76ae0205d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/169_jpg.rf.0220e20958822ea3d1c0721c3bf0447e.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/169_jpg.rf.0220e20958822ea3d1c0721c3bf0447e.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/169_jpg.rf.97c7bcf4718d4fbe5199a5be71f510a1.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/169_jpg.rf.97c7bcf4718d4fbe5199a5be71f510a1.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/17_jpg.rf.9b16288d874755fefefcb36dcd646ea4.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/17_jpg.rf.9b16288d874755fefefcb36dcd646ea4.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.2be8e192494409391b825426d45be8a3.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.2be8e192494409391b825426d45be8a3.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.4294c543683697ae8c7d2ab71f5d286c.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.4294c543683697ae8c7d2ab71f5d286c.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.af09195c4664a4f6248772a0a33e237d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/182_jpg.rf.af09195c4664a4f6248772a0a33e237d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/183_jpg.rf.a034750829c3ba855e5020521f90b3ba.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/183_jpg.rf.a034750829c3ba855e5020521f90b3ba.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/187_jpg.rf.f74f7bfd9996994695ca601e7c999388.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/187_jpg.rf.f74f7bfd9996994695ca601e7c999388.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.140fc7e4b93d63f37d5da659c9a8d0e0.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.140fc7e4b93d63f37d5da659c9a8d0e0.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.b0e97794e4300fa74ee03811f072f5f6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.b0e97794e4300fa74ee03811f072f5f6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.dd99856f4ec0b75de6b6d10a7da7e77c.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/188_jpg.rf.dd99856f4ec0b75de6b6d10a7da7e77c.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.25de40d7d926d2fd04c41875ff162c52.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.25de40d7d926d2fd04c41875ff162c52.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.4df1b87e5dd924f9b7e7907ae46e7c46.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.4df1b87e5dd924f9b7e7907ae46e7c46.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.7b2cee28f99fe209b84d3a21d44df74d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/189_jpg.rf.7b2cee28f99fe209b84d3a21d44df74d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.5bdf9ce282f638a93067bb5348dad9cb.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.5bdf9ce282f638a93067bb5348dad9cb.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.87683861e101851e841c8c3fd20492d4.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.87683861e101851e841c8c3fd20492d4.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.d8c2a68bf70f182e7a9ea34fecb00af2.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/18_jpg.rf.d8c2a68bf70f182e7a9ea34fecb00af2.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/18_mri_0_2078_jpeg.rf.0635a4cf57653acc4518dd4b23445440.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/18_mri_0_2078_jpeg.rf.0635a4cf57653acc4518dd4b23445440.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/192_jpg.rf.3107aca3f67d4a3b609e7f7a2e2c8056.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/192_jpg.rf.3107aca3f67d4a3b609e7f7a2e2c8056.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/192_jpg.rf.b7d33255955bd5d415eec9d420457ae9.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/192_jpg.rf.b7d33255955bd5d415eec9d420457ae9.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/193_jpg.rf.7149fc88469b11e18381223ac09e3ffc.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/193_jpg.rf.7149fc88469b11e18381223ac09e3ffc.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/19_mri_0_166_jpeg.rf.9bc9b4c7cb8b48f375ebea449a2327db.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/19_mri_0_166_jpeg.rf.9bc9b4c7cb8b48f375ebea449a2327db.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/19_mri_0_5451_jpeg.rf.fd5c009e4716d914b32cadbf339d77e7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/19_mri_0_5451_jpeg.rf.fd5c009e4716d914b32cadbf339d77e7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/19_mri_0_7015_jpeg.rf.605a1704abeedea8392b152073ba4365.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/19_mri_0_7015_jpeg.rf.605a1704abeedea8392b152073ba4365.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/19_mri_png.rf.e2b3373e65e96d562b6afc9e13346c5d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/19_mri_png.rf.e2b3373e65e96d562b6afc9e13346c5d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/1_jpg.rf.7cb5b0dcc7238ca93c479d93284daa01.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/1_jpg.rf.7cb5b0dcc7238ca93c479d93284daa01.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/1_jpg.rf.d814e7b1e101b338e48a54355093e9d6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/1_jpg.rf.d814e7b1e101b338e48a54355093e9d6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/207_jpg.rf.9604588a550e9dfa26c5dc560e7e7ae5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/207_jpg.rf.9604588a550e9dfa26c5dc560e7e7ae5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/207_jpg.rf.fb17e2a8fd783c0ed7efe55822092aec.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/207_jpg.rf.fb17e2a8fd783c0ed7efe55822092aec.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.0d67cd31106df9a3b4e45adddde40f3a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.0d67cd31106df9a3b4e45adddde40f3a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.2c35bd1a54889ef18869670ed14c5dee.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.2c35bd1a54889ef18869670ed14c5dee.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.939060c836092896f7d7e21cdd550538.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/208_jpg.rf.939060c836092896f7d7e21cdd550538.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/20_mri_0_3208_jpeg.rf.6c62876485823aa4505c29dd24387811.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/20_mri_0_3208_jpeg.rf.6c62876485823aa4505c29dd24387811.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/215_jpg.rf.19569184c195f7dec821593020b7f30d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/215_jpg.rf.19569184c195f7dec821593020b7f30d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.0c410258e3d08303763cdf0c6922f2fc.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.0c410258e3d08303763cdf0c6922f2fc.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.6131d5b6de921380a2729b18d5ffae9a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.6131d5b6de921380a2729b18d5ffae9a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.d146a4a16cc8b656ff6a2cbb4a8e73e9.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.d146a4a16cc8b656ff6a2cbb4a8e73e9.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.d88245b6db2bd9707750f78af86ffa29.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/21_jpg.rf.d88245b6db2bd9707750f78af86ffa29.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/221_jpg.rf.c856bd2401b3572ecdd18a31940b061b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/221_jpg.rf.c856bd2401b3572ecdd18a31940b061b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/224_jpg.rf.22ec4ab8980bfd1aaa62e467cf01c185.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/224_jpg.rf.22ec4ab8980bfd1aaa62e467cf01c185.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/224_jpg.rf.44ad28097c8ec98988d9674b4c261b3d.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/224_jpg.rf.44ad28097c8ec98988d9674b4c261b3d.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/229_jpg.rf.a512613ae8e2bdbe459f4eefc0021bc0.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/229_jpg.rf.a512613ae8e2bdbe459f4eefc0021bc0.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/229_jpg.rf.b067a9ce40fc9ae0f34757b6a12682f7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/229_jpg.rf.b067a9ce40fc9ae0f34757b6a12682f7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/22_mri_0_900_jpeg.rf.2e7ceba44cd0c6d1341d3aa676450556.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/22_mri_0_900_jpeg.rf.2e7ceba44cd0c6d1341d3aa676450556.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/230_jpg.rf.489de33fa38832c556cc1893104a2f26.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/230_jpg.rf.489de33fa38832c556cc1893104a2f26.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/230_jpg.rf.97dead3342a6797976204b1a2809c17c.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/230_jpg.rf.97dead3342a6797976204b1a2809c17c.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/232_jpg.rf.adce13fd8cbd1172f487f8fabe423fde.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/232_jpg.rf.adce13fd8cbd1172f487f8fabe423fde.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/233_jpg.rf.921777defd61280fb5bf336e905a68bc.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/233_jpg.rf.921777defd61280fb5bf336e905a68bc.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/23_jpg.rf.8feebcf741d7b3ece9bce968e83899ca.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/23_jpg.rf.8feebcf741d7b3ece9bce968e83899ca.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/23_jpg.rf.9871416a240e834cf9c0d4daa5f79460.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/23_jpg.rf.9871416a240e834cf9c0d4daa5f79460.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.58df7d3ab934cb1f00cbe23d40e58072.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.58df7d3ab934cb1f00cbe23d40e58072.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.f5e11017deafe9836ba6708bdf62ff04.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.f5e11017deafe9836ba6708bdf62ff04.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.f67da468ebb52f4102a4fcf562dd9ad5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/24_jpg.rf.f67da468ebb52f4102a4fcf562dd9ad5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/259_jpg.rf.1e0d3164655553d3b00ce06123e3633e.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/259_jpg.rf.1e0d3164655553d3b00ce06123e3633e.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/25_jpg.rf.d691ef48f1d2319d86e52f233787138e.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/25_jpg.rf.d691ef48f1d2319d86e52f233787138e.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/26_mri_0_4485_jpeg.rf.4c91d9ffc005e0e07ce4025badf8c0b5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/26_mri_0_4485_jpeg.rf.4c91d9ffc005e0e07ce4025badf8c0b5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/29_jpg.rf.01df13d9847c9a997fdbe22ad4755e72.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/29_jpg.rf.01df13d9847c9a997fdbe22ad4755e72.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.04812af4e6baeb6209c21b06bec4d47f.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.04812af4e6baeb6209c21b06bec4d47f.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.61dad87f5eccb818a3509641f745bef4.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.61dad87f5eccb818a3509641f745bef4.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.c433549fea4c6a4dcbcab25594d42723.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/30_jpg.rf.c433549fea4c6a4dcbcab25594d42723.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.1655992e61c80b13cb0f9bbce9ac49a2.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.1655992e61c80b13cb0f9bbce9ac49a2.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.3137ef984ffc89395501f3623ac06d26.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.3137ef984ffc89395501f3623ac06d26.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.747b700ca49b8f5e86f81dcb0f75d9d0.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.747b700ca49b8f5e86f81dcb0f75d9d0.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.aed660b3ff94e15a82f235fa02d57e9a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/33_jpg.rf.aed660b3ff94e15a82f235fa02d57e9a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/38_jpg.rf.af68f0709c165ab22d73c682436d38b5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/38_jpg.rf.af68f0709c165ab22d73c682436d38b5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/38_jpg.rf.fdab65fad5d5f3ff5c013c0ea04dac27.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/38_jpg.rf.fdab65fad5d5f3ff5c013c0ea04dac27.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/39_jpg.rf.2aa89d9ada42e35f4e8159a1e681d28e.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/39_jpg.rf.2aa89d9ada42e35f4e8159a1e681d28e.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/39_jpg.rf.f395ba41e7c78239c7ab67c17ca93378.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/39_jpg.rf.f395ba41e7c78239c7ab67c17ca93378.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/42_jpg.rf.195ad52719772b267ebe745fb9cc4fbd.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/42_jpg.rf.195ad52719772b267ebe745fb9cc4fbd.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/42_jpg.rf.472ff080d1b4959f8ade8de2048a51c7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/42_jpg.rf.472ff080d1b4959f8ade8de2048a51c7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/47_jpg.rf.9a5ca1b50cd34cbb3529ee3dfe15e62b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/47_jpg.rf.9a5ca1b50cd34cbb3529ee3dfe15e62b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/49_jpg.rf.6c4e46e109a3fe19b86fa1579c73cc13.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/49_jpg.rf.6c4e46e109a3fe19b86fa1579c73cc13.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/56_jpg.rf.fd475eb0fc6fb0e29cb07dc8d264a519.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/56_jpg.rf.fd475eb0fc6fb0e29cb07dc8d264a519.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.aa3a776bcb80c00d9bcd71980b7caa2b.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.aa3a776bcb80c00d9bcd71980b7caa2b.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.b0744e6cd30bab82c612b9d7757ec128.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.b0744e6cd30bab82c612b9d7757ec128.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.e57b879814d534f08d75dc5b34737dcd.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/58_jpg.rf.e57b879814d534f08d75dc5b34737dcd.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/59_jpg.rf.13e4113cbb1a1a1ae53e58577f2f513f.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/59_jpg.rf.13e4113cbb1a1a1ae53e58577f2f513f.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/59_jpg.rf.50f3d8b103644341d682a29b8965c707.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/59_jpg.rf.50f3d8b103644341d682a29b8965c707.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/5_jpg.rf.38d258e57404970ce0daf25d3dfee4b3.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/5_jpg.rf.38d258e57404970ce0daf25d3dfee4b3.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/61_jpg.rf.9b078c080ce18d406062750d59d369de.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/61_jpg.rf.9b078c080ce18d406062750d59d369de.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.0780c4de58e636d346fb4e6c33f9235a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.0780c4de58e636d346fb4e6c33f9235a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.756b0f152a44871fe1e850e7093489ea.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.756b0f152a44871fe1e850e7093489ea.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.9829c448b3c6342564734948c2189d86.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.9829c448b3c6342564734948c2189d86.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.c53a0b8f59dd316dd93104aaa3f96d5a.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/67_jpg.rf.c53a0b8f59dd316dd93104aaa3f96d5a.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/69_jpg.rf.9f2ad6f4338509140ed4289ebbc19139.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/69_jpg.rf.9f2ad6f4338509140ed4289ebbc19139.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/79_jpg.rf.78c8c3c4012a3d828e79f034cf2dd5fb.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/79_jpg.rf.78c8c3c4012a3d828e79f034cf2dd5fb.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/79_jpg.rf.8bd516c3e819cac4c4e763c0b4185003.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/79_jpg.rf.8bd516c3e819cac4c4e763c0b4185003.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/7_jpg.rf.0cdc00fd1eb0c4cacd7849401f52b640.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/7_jpg.rf.0cdc00fd1eb0c4cacd7849401f52b640.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/81_jpg.rf.8d29696270c13c0529993336e8b48c33.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/81_jpg.rf.8d29696270c13c0529993336e8b48c33.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/82_jpg.rf.029e9fedc429a55a7d6a53e31db02305.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/82_jpg.rf.029e9fedc429a55a7d6a53e31db02305.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/82_jpg.rf.5a3c76273963e3a77c24389402754ddd.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/82_jpg.rf.5a3c76273963e3a77c24389402754ddd.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/85_jpg.rf.19c936fff30c533f6be4b6387c285627.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/85_jpg.rf.19c936fff30c533f6be4b6387c285627.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/85_jpg.rf.30de000338e54550ac787567b0d11963.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/85_jpg.rf.30de000338e54550ac787567b0d11963.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/86_jpg.rf.b8e18505035a64082a0c06ee4ed33db6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/86_jpg.rf.b8e18505035a64082a0c06ee4ed33db6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/86_jpg.rf.d6d11010a82c2bcbdebe75af8e63403f.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/86_jpg.rf.d6d11010a82c2bcbdebe75af8e63403f.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/96_jpg.rf.7ce0f584ca293cbeb03496e0387f9339.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/96_jpg.rf.7ce0f584ca293cbeb03496e0387f9339.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/98_jpg.rf.37df8365902d69eb73efc7553cd5443f.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/98_jpg.rf.37df8365902d69eb73efc7553cd5443f.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp_Noise/98_jpg.rf.9ebc109c09e9fd646b947ad80b5cfd65.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/temp_Noise/98_jpg.rf.9ebc109c09e9fd646b947ad80b5cfd65.jpg" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/main_pipeline.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2zv97s7DU5aFD9atHfOgAqb4zNF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Pap1Proto1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.extra.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main_pipeline.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/rajwa/Desktop/Ron/ALexNet+NoProp&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-PY-242.21829.153" />
+        <option value="bundled-python-sdk-464836ebc622-b74155a9e76b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-242.21829.153" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="97d6978e-d62c-404f-8639-41a0455967c0" name="Changes" comment="" />
+      <created>1752600515968</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752600515968</updated>
+      <workItem from="1752600517361" duration="854000" />
+      <workItem from="1753336585302" duration="3188000" />
+      <workItem from="1753469295665" duration="4702000" />
+      <workItem from="1753978089504" duration="1197000" />
+      <workItem from="1756067108122" duration="1329000" />
+      <workItem from="1757957880505" duration="103000" />
+      <workItem from="1760459310356" duration="126000" />
+      <workItem from="1760546583669" duration="2000" />
+      <workItem from="1762769619949" duration="4001000" />
+      <workItem from="1765380848692" duration="68000" />
+      <workItem from="1770204152361" duration="1623000" />
+      <workItem from="1770544089674" duration="2690000" />
+      <workItem from="1770548555105" duration="7943000" />
+      <workItem from="1771161353476" duration="8503000" />
+      <workItem from="1778772571206" duration="5559000" />
+      <workItem from="1779437074961" duration="1975000" />
+      <workItem from="1779439608231" duration="20237000" />
+      <workItem from="1781931879606" duration="63000" />
+      <workItem from="1784744462193" duration="503000" />
+      <workItem from="1784827249666" duration="946000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BoneFracture$Pap1Proto1.coverage" NAME="Pap1Proto1 Coverage Results" MODIFIED="1753470049335" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BoneFracture$main_pipeline.coverage" NAME="main_pipeline Coverage Results" MODIFIED="1780579609280" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BoneFracture$extra.coverage" NAME="extra Coverage Results" MODIFIED="1780578890486" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
